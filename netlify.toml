@@ -1,0 +1,15 @@
+# Netlify Configuration for Stripe Integration Frontend
+
+[build]
+  base = "frontend"
+  command = "npm run build"
+  publish = "build"
+
+# Redirect all routes to index.html for React Router support
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Environment variables (set these in Netlify Dashboard)
+# REACT_APP_BACKEND_URL = your-backend-url
